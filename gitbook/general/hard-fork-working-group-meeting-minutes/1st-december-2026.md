@@ -69,6 +69,7 @@
   * [Luma calendar](https://luma.com/calendar/cal-TMjYNpSY4huYYif)
   * [Email](mailto:hard-fork@intersectmbo.org)
 * [Dijkstra era | Cardano's next protocol upgrade](https://www.youtube.com/watch?v=k4x0eP_h1Qo)
+* [Blocks produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
 * [BLS Key rotation](https://github.com/input-output-hk/ouroboros-leios/issues/1024)
 * [Leios Cost Estimator](https://leios.cardano-scaling.org/cost-estimator/)
 * [Dijkstra readiness tracker](https://docs.google.com/spreadsheets/d/1C1Ai_YTqwKLHtICunzbh_o0FD9XB54Kh/edit?usp=sharing\&ouid=106134819668558877362\&rtpof=true\&sd=true)
