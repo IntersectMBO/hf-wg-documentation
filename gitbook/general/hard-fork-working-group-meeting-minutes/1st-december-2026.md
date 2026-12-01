@@ -31,7 +31,7 @@
 3. Euler Scoping Working Group
    * **Date:** 1st December
    * **Time:** 5pm UTC
-   * **Google meet link:** <a href="https://meet.google.com/pwi-xcdy-xun" target="_blank">meet.google.com/pwi-xcdy-xun</a> (Luma calendar)
+   * **Google meet link:** <a href="https://meet.google.com/pwi-xcdy-xun" target="_blank">meet.google.com/pwi-xcdy-xun</a> ([Luma calendar](https://luma.com/calendar/cal-TMjYNpSY4huYYif))
    * <a href="https://docs.google.com/document/d/14YtDSJco0hqp-vWbWiNzHYkm4bOe6d9zBEPLW1k1hH0/edit?tab=t.0" target="_blank">Euler Scoping Working Group - Charter and Joint TSC/Product Committee Motion</a> (everybody with the link have commetning access)
 4. AOB
 
