@@ -14,7 +14,8 @@
    2. Constitutional amendments - [Dijkstra era parameters in CAP - v7](https://cap.intersectmbo.org/#/detail/12)
       1. Go/No-go motion for the submission of the **New constitution or guardrails script** type of governance action
    3. Plutus V4 (Parameter Update)
-      1. &#x20;Plutus Cost Model and primitive updates may require a Parameter Update action for activation.
+      1. Parameter Committee got the cost model parameters from the Plutus team, which are to be used for V1-V4
+      2. Review needed before preparing the governance action
    4. Forking
       1. Testnets
          * Hard fork release candidate (11.3), later promoted to 12.0, required for Preview and Preprod hard forks.
