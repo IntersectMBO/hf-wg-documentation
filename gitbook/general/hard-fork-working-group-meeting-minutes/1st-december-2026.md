@@ -7,7 +7,7 @@
 1. [Action items from the last call](https://cardanoupgrades.docs.intersectmbo.org/general/hard-fork-working-group-meeting-minutes/24th-november-2026#action-items-and-next-steps) - Bosko
 2. [Dijkstra era hard fork](https://cardanoupgrades.docs.intersectmbo.org/dijkstra-era/dijkstra-overview) - Bosko, all
    1. Releases
-      1. 11.2.1, 11.2.2, 11.2.3 - Jeff, Amani, Sam
+      1. 11.2.4 - Jeff, Amani, Sam
       2. 11.3 - Sebastian
          * [Leios Cost Estimator](https://leios.cardano-scaling.org/cost-estimator/)
       3. [Project view of versions](https://github.com/orgs/input-output-hk/projects/167/views/15)
@@ -21,23 +21,26 @@
          * Hard fork release candidate (11.3), later promoted to 12.0, required for Preview and Preprod hard forks.
       2. Mainnet
          * Linear Leios activation (Parameter Update) Once on Protocol Version 12, SPOs will need to register BLS keys and reach a stake threshold for the activation of the Linear Leios protocol. Parameters will then be fine tuned over a series of Parameter Update actions.
-   5. FOrking h
-   6. [Dijkstra risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?gid=66373110#gid=66373110) review
-   7. [Dijkstra readiness tracker](https://docs.google.com/spreadsheets/d/1C1Ai_YTqwKLHtICunzbh_o0FD9XB54Kh/edit?gid=960883614#gid=960883614) review
+   5. [Dijkstra risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?gid=66373110#gid=66373110) review
+   6. [Dijkstra readiness tracker](https://docs.google.com/spreadsheets/d/1C1Ai_YTqwKLHtICunzbh_o0FD9XB54Kh/edit?gid=960883614#gid=960883614) review
       1. Lace is planning to deprecate the [cardano-js-sdk](https://github.com/input-output-hk/cardano-js-sdk) repo at the Dijkstra Era Boundary
       2. [Readiness DevX initiative by IO](https://input-output-hk.github.io/devx-updates/map/dijkstra/) (interactive diagram)
-   8. Node diversity
+   7. Node diversity
       1. [Blocks produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
          * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
-      2. Haskell, Amaru (Rust), Dingo (Go), Dugite (Rust), TSUNAGI (Zig), Gerolamo (TypeScript), Dolos (Rust), Turbocardano (C++), Razor (.NET), Scalus (Scala), Yano (Java)
-3. AOB
+3. Euler Scoping Working Group
+   * **Date:** 1st December
+   * **Time:** 5pm UTC
+   * **Google meet link:** <a href="https://meet.google.com/pwi-xcdy-xun" target="_blank">meet.google.com/pwi-xcdy-xun</a> (Luma calendar)
+   * <a href="https://docs.google.com/document/d/14YtDSJco0hqp-vWbWiNzHYkm4bOe6d9zBEPLW1k1hH0/edit?tab=t.0" target="_blank">Euler Scoping Working Group - Charter and Joint TSC/Product Committee Motion</a> (everybody with the link have commetning access)
+4. AOB
 
 #### Key materials
 
 * Summary
   * **Dijkstra Era hard fork**
     * Releases
-      * 11.2.x family of releases
+      * 11.2.4
         *
       * [11.3](https://github.com/orgs/input-output-hk/projects/167/views/15)
         *
