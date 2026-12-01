@@ -11,13 +11,21 @@
       2. 11.3 - Sebastian
          * [Leios Cost Estimator](https://leios.cardano-scaling.org/cost-estimator/)
       3. [Project view of versions](https://github.com/orgs/input-output-hk/projects/167/views/15)
-   2. Constitutional amendments - [Dijkstra era parameters in CAP](https://cap.intersectmbo.org/#/detail/12)
-   3. Forking the testnets
-   4. [Dijkstra risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?gid=66373110#gid=66373110) review
-   5. [Dijkstra readiness tracker](https://docs.google.com/spreadsheets/d/1C1Ai_YTqwKLHtICunzbh_o0FD9XB54Kh/edit?gid=960883614#gid=960883614) review
+   2. Constitutional amendments - [Dijkstra era parameters in CAP - v7](https://cap.intersectmbo.org/#/detail/12)
+      1. Go/No-go motion for the submission of the **New constitution or guardrails script** type of governance action
+   3. Plutus V4 (Parameter Update)
+      1. &#x20;Plutus Cost Model and primitive updates may require a Parameter Update action for activation.
+   4. Forking
+      1. Testnets
+         * Hard fork release candidate (11.3), later promoted to 12.0, required for Preview and Preprod hard forks.
+      2. Mainnet
+         * Linear Leios activation (Parameter Update) Once on Protocol Version 12, SPOs will need to register BLS keys and reach a stake threshold for the activation of the Linear Leios protocol. Parameters will then be fine tuned over a series of Parameter Update actions.
+   5. FOrking h
+   6. [Dijkstra risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?gid=66373110#gid=66373110) review
+   7. [Dijkstra readiness tracker](https://docs.google.com/spreadsheets/d/1C1Ai_YTqwKLHtICunzbh_o0FD9XB54Kh/edit?gid=960883614#gid=960883614) review
       1. Lace is planning to deprecate the [cardano-js-sdk](https://github.com/input-output-hk/cardano-js-sdk) repo at the Dijkstra Era Boundary
       2. [Readiness DevX initiative by IO](https://input-output-hk.github.io/devx-updates/map/dijkstra/) (interactive diagram)
-   6. Node diversity
+   8. Node diversity
       1. [Blocks produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
          * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
       2. Haskell, Amaru (Rust), Dingo (Go), Dugite (Rust), TSUNAGI (Zig), Gerolamo (TypeScript), Dolos (Rust), Turbocardano (C++), Razor (.NET), Scalus (Scala), Yano (Java)
