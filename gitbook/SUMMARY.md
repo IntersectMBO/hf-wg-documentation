@@ -98,6 +98,7 @@
 ## EULER ERA UPGRADE
 
 * [Euler upgrade overview](euler-era-upgrade/euler-upgrade-overview.md)
+* [Euler scoping working group meeting minutes](euler-era-upgrade/euler-scoping-working-group-meeting-minutes.md)
 
 ## van Rossem Upgrade
 
