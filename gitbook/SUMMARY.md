@@ -95,6 +95,10 @@
 * [Dijkstra upgrade bulletins](dijkstra-era-upgrade/dijkstra-upgrade-bulletins.md)
 * [Dijkstra upgrade reference materials](dijkstra-era-upgrade/dijkstra-upgrade-reference-materials.md)
 
+## EULER ERA UPGRADE
+
+* [Euler upgrade overview](euler-era-upgrade/euler-upgrade-overview.md)
+
 ## van Rossem Upgrade
 
 * [van Rossem upgrade overview](van-rossem-upgrade/van-rossem-hard-fork-overview.md)
