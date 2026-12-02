@@ -50,9 +50,7 @@
       * [Dijkstra era parameters in CAP - v7](https://cap.intersectmbo.org/#/detail/12) available since yesterday
         * Among other things, includes values for pending placeholders from v6
       * At the moment, it is expected that v8 will be the final one with major changes already there
-      * Out of 26 people on the call, no-one expressed concerns to submit New constitution and guardrails type of governance action on DijkstraNet as soon as Carlos can make it ready
-        * After the initilal validation on Dijkstra and if no blocking issues appear, New constitution and guardrails type of governance action is expected to be submitted on Preview on Thursday, 3rd December
-          * The decision will be made on the Hard Fork working group status call on the same day
+      * Out of 26 people on the call, no-one expressed concerns to submit New constitution and guardrails type of governance action on DijkstraNet and Preview as soon as Carlos can make them ready
     * Linear Leios
       * Different approaches on off-switch were discussed
         * Protocol level "on" switch so we get to choose when it turns on
@@ -81,7 +79,7 @@
       * Preview
         * The target is to fork the Preview testnet in December with the right node version
         * The necessary step is to have the 12.0 version of the node capable of surviving the hard fork event
-        * First stepping stone towards the Dijkstra era will be the submission of the New Constitution and guardrails governance action this week pending the validation on DijkstraNet
+        * First stepping stone towards the Dijkstra era will be the submission of the New Constitution and guardrails governance action today
     * Readiness and community engagement
       * During the call, Hard Fork working group has learned of [Blockfrost services shutting down](https://x.com/blockfrost_io/status/2127803580904313125?a=pXtgsT1Dl3F0ovqL9ME\&s=20)
       * Preview closes December 15, 2026
@@ -123,7 +121,7 @@
 #### **Action items and next steps**
 
 * **Carlos:** Submit New Constitution and guardrails type of governance action on DijkstraNet as soon as its ready
-* **Elena/Carlos:** Submit New Constitution and guardrails type of governance action on Preview pending the validation on DijkstraNet
+* **Elena/Carlos:** Submit New Constitution and guardrails type of governance action on Preview as soon as its ready
 * **Bosko:** Schedule the Hard Fork working group status call for Thursday this week
 * **Jeff:** Confirm the chosen path for Ogmios/Kupo from the readiness aspect
 * **Kevin/TSC:** Provide baseline to the Leios team for the hardware requirements
