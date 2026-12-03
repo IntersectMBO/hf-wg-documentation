@@ -22,42 +22,38 @@
   * **Dijkstra Era hard fork**
     * Releases
       * 11.2.4
-        *
+        * Expected to be pre-released by the end of this week
       * [11.3](https://github.com/orgs/input-output-hk/projects/167/views/15)
-        *
+        * All the necessary PRs are coming together
+        * RC 2026w49 is expected later today or tomorrow
+          * Musashi Dojo will be respun with it
     * Forking timeline
       * Testnets
         * DijkstraNet
+          * Currently in Dijkstra era with everything from DIjkstra scope but Linear Leios (CIP-164) and Fair Min Fees (CIP-23), running on 11.2.1 pre-release
         * Preview
+          * Working traget remains to be December 2026, pending the release of 12.0 node candidate
         * PreProd
+          * Not expected to fork before January 2027
       * Mainnet
     * Constitutional amendments
-      *
+      * v7 in CAP
+      * v8 is expected to be the final version
     * Plutus
-      *
-    * Cardano Testnets
-      * DijkstraNet
-        * Currently running with the pre-released 11.2.x version of the node
-          * It includes all of the Dijkstra scope but Linear Leios (CIP-164) and Fair Min Fees (CIP-23)
-          * It also allows registration of BLS keys
-        * Downstream tooling teams are encouraged to start the integration against the available Dijkstra era feature set
-        * Advanced configuration of DijkstraNet Testnet available [here](https://book.play.dev.cardano.org/adv-dijkstra.html)
-        * Discord channel: [dijkstra-net](https://discord.com/channels/826816523368005654/1565517149047361586)
-      * Musashi Testnet
-        * Downstream tooling teams are encouraged to do the early integration against 11.3 prototype on Musashi Testnet
-        * Week 48 of the Haskell node release is available <a href="https://github.com/input-output-hk/ouroboros-leios/releases/tag/rc-2026w48" target="_blank">here</a>
-          * Caution: Turned out to be incompatible with recent plutusv4 sub-transactions as used on the Musashi Dojo network. Run `2026w47` or await `2026w49` for the respin to production-grade
-        * Amaru node is also running on Musashi
-        * Discord channel: [musashi-testnet](https://discord.com/channels/826816523368005654/1517210858365911242)
-      * SanchoNet
-        * Expected to soon fork into the Dijkstra era
-        * Discord channel: [sanchonet](https://discord.com/channels/826816523368005654/1141734250438197370)
-      * Preview
-        * The target is to fork the Preview testnet in December with the right node version
-        * The necessary step is to have the 12.0 version of the node capable of surviving the hard fork event
-        * First stepping stone towards the Dijkstra era will be the submission of the New Constitution and guardrails governance action today
+      * Plutus v4 Cost Model Changes have been passed on to the Parameter Committee with an evaluation
+      * Relatively isolated change, potentially to progress it after the hard fork depending on timings/readiness
+    * Preview
+      * The target is to fork the Preview testnet in December with the right node version
+      * The necessary step is to have the 12.0 version of the node capable of surviving the hard fork event
+      * First stepping stone towards the Dijkstra era will be the submission of the New Constitution and guardrails governance action today
     * Readiness and community engagement
-      *
+      * [Blockfrost services shutting down](https://x.com/blockfrost_io/status/2127803580904313125?a=pXtgsT1Dl3F0ovqL9ME\&s=20) remains in the focus of the Hard Fork working group
+        * Preview closes December 15, 2026
+        * Preprod and IPFS closes December 30, 2026
+        * Mainnet closes January 31, 2027
+      * Since two days ago, Blockfrost is in maintenance mode: no new accounts and no new features. Existing API keys keep working until each network's closing date
+      * As [shared on the official Blockfrost X account](https://x.com/blockfrost_io/status/2127803595466973600?a=d28xIZlVNUaPYkjAND0\&s=20): _"Demeter by_ [_@TxPipe\_tools_](https://x.com/txpipe_tools) _is ready for migrations now. Log in to your dashboard to find your migration link."_
+      * Its expected to have serious impact on the integration of downstream tooling, libraries exchanges, etc
 
 #### **Reference links and engagement points**
 
@@ -76,18 +72,12 @@
 * [Dijkstra Risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?usp=sharing)
 * [Dijkstra era parameters in CAP](https://cap.intersectmbo.org/#/detail/12)
 * [Antithesis](https://cardanofoundation.org/blog/improving-cardano-antithesis)
-* [Recording](https://drive.google.com/file/d/1HEzd_2qqjGwXk8Yg1lPcuXk1GFHRvOVg/view?usp=drive_link)
-* [Transcript](https://docs.google.com/document/d/15lmdmV12XliOta_kjdnquuTDo1wgoRzJun401SEx_6Q/edit?usp=drive_link)
-* [Chat](https://drive.google.com/file/d/1P75v77kfXsYn-yiiO3SezfE3AKqrIvSM/view?usp=drive_link)
+* [Recording](https://drive.google.com/file/d/1FRb_yz4MOuywr4K7KxVb7wFVRzS39d1L/view?usp=sharing)
+* [Transcript](https://docs.google.com/document/d/1QzkkI4Ccu2t5r9wfgi-yaG1OTp_cDd1tataU_z3Yohg/edit?usp=sharing)
 
 #### **Action items and next steps**
 
-* **Carlos:** Submit New Constitution and guardrails type of governance action on DijkstraNet as soon as its ready
-* **Elena/Carlos:** Submit New Constitution and guardrails type of governance action on Preview as soon as its ready
-* **Bosko:** Schedule the Hard Fork working group status call for Thursday this week
-* **Jeff:** Confirm the chosen path for Ogmios/Kupo from the readiness aspect
 * **Kevin/TSC:** Provide baseline to the Leios team for the hardware requirements
   * **Jeff/IO:** Provide hardware requirements
 * **Bosko:** Add Blockfrost shutting down services to Dijkstra risk log
 * **Bosko:** Adjust Dijkstra risk log for better visibility and risk management
-
