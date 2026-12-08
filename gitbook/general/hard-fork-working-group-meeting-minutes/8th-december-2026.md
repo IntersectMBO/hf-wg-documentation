@@ -28,6 +28,8 @@
          * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
       3. Amaru
          * [SPO Pioneer Incentive](https://amaru.global/spo-pioneer-incentive/registration/)
+      4. Scala 3 Cardano node
+         * [Synced mainnet from genesis to tip: 26h 21m](https://x.com/scasplte2/status/2128247805861143009?s=19)
 3. Euler Scoping Working Group
    * **Date:** 1st December
    * **Time:** 5pm UTC
