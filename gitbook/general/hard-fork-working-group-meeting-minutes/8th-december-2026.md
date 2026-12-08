@@ -19,15 +19,22 @@
    5. [Dijkstra risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?gid=66373110#gid=66373110) review
    6. [Dijkstra readiness tracker](https://docs.google.com/spreadsheets/d/1C1Ai_YTqwKLHtICunzbh_o0FD9XB54Kh/edit?gid=960883614#gid=960883614) review
       1. Critical path
-      2. [Readiness DevX initiative by IO](https://input-output-hk.github.io/devx-updates/map/dijkstra/) (interactive diagram)
+      2. [Readiness DevX initiative by AlwaysTrue](https://input-output-hk.github.io/devx-updates/map/dijkstra/) (interactive diagram)
+      3. [Dijkstra Community Readiness GitHub View by AlwaysTrue](https://github.com/orgs/alwaystrueio/projects/1/views/1) (critical path)
+      4. [Mesh 2.0 released](https://x.com/meshsdk/status/2128448857642062326)
    7. Node diversity
-      1. [Blocks produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
+      1. [Cardano Node Diversity by Pragma](https://musik-c.github.io/cardano-node-diversity/#get-started)
+      2. [Blocks produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
          * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
+      3. Amaru
+         * [SPO Pioneer Incentive](https://amaru.global/spo-pioneer-incentive/registration/)
 3. Euler Scoping Working Group
    * **Date:** 1st December
    * **Time:** 5pm UTC
    * [Meeting minutes](https://cardanoupgrades.docs.intersectmbo.org/euler-era-upgrade/euler-scoping-working-group-meeting-minutes/1st-december-2026)
-4. AOB
+4. Cardano Online Hackathon
+   1. 800 entries; [https://alwaystrue.io/hackathon](https://alwaystrue.io/hackathon)
+5. AOB
 
 #### Key materials
 
