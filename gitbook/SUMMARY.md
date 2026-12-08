@@ -92,6 +92,7 @@
   * [Pledge Leverage-Based Staking Rewards](dijkstra-era-upgrade/dijkstra-upgrade-overview/pledge-leverage-based-staking-rewards.md)
   * [Peras codec extensions](dijkstra-era-upgrade/dijkstra-upgrade-overview/peras-codec-extensions.md)
   * [Fair Min Fees (CIP-23)](dijkstra-era-upgrade/dijkstra-upgrade-overview/fair-min-fees-conditional.md)
+  * [Ouroboros Peras](dijkstra-era-upgrade/dijkstra-upgrade-overview/ouroboros-peras.md)
 * [Dijkstra upgrade readiness](dijkstra-era-upgrade/dijkstra-upgrade-readiness.md)
 * [Dijkstra upgrade FAQ](dijkstra-era-upgrade/dijkstra-upgrade-faq.md)
 * [Dijkstra upgrade bulletins](dijkstra-era-upgrade/dijkstra-upgrade-bulletins.md)
