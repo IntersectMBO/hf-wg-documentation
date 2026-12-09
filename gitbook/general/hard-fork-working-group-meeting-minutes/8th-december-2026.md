@@ -57,11 +57,18 @@
         * There needs to be a clear set of criteria to promote 11.3 to 12.0 and endorse it by the Hard Fork Working Group for the use on Preview
         * Andrzej Kopec from Midnight underlined the need for the respective DBSync version compatible with the latest nodes which he got confirmation for about being ready and developed in parallel with the node
     * Scope
-      *
+      * **CIP-159 / withdraw-zero impact (Dijkstra)**
+        * CIP-159 direct deposits need no witness from the receiving account, so anyone can deposit into any stake account, including a dApp's script stake account.
+        * Transactions with Plutus V1–V3 scripts must withdraw the exact account balance. Depositing even 1 lovelace makes their "withdraw zero hack" transactions fail. This can be used to grief or effectively block affected dApps. Chain liveness is not affected.
+        * **Interim for V1–V3:** off-chain code queries the actual balance, withdraws that exact amount, and retries on failure. This works around the problem but doesn't stop a determined attacker.
+        * This should be considered a dApp-breaking change. Need to assess impact especially on the CIP-113 programmable tokens design
+        * **Ledger team:** Expected behaviour currently. dApps should move to Plutus V4 and use CIP-112 observe scripts, which replace the trick properly
+        * **Refs:** <a href="https://github.com/IntersectMBO/cardano-ledger/issues/6329" target="_blank">cardano-ledger#6329</a>, <a href="https://github.com/cardano-foundation/cip113-programmable-tokens/issues/148" target="_blank">cip113-programmable-tokens#148</a>
     * Constitutional amendments
       * [Version 8](https://cap.intersectmbo.org/#/detail/12) of the new constitution and guardrails have become available earlier today in CAP portal
         * [Version 9](https://cap.intersectmbo.org/#/detail/12) expected later today where the abstract and motivation updates will be moved to their own fields; no change to the constitutional text.
       * There is an upcoming meeting which would help finalize reference scripts
+      * Aiming to submit New constitution and guardrails script governance action on mainnet before Christmas
     * Plutus cost models
       * Quick overview and analysis done by the parameter committee as shared by Kevin
       * There are certain changes that increase costs which people need to be aware of
@@ -77,7 +84,7 @@
         * Discord channel: [dijkstra-net](https://discord.com/channels/826816523368005654/1565517149047361586)
       * Musashi Testnet
         * Downstream tooling teams are encouraged to do the early integration against 11.3 prototype on Musashi Testnet
-        * Week 49 of the Haskell node release is available <a href="https://github.com/input-output-hk/ouroboros-leios/releases/tag/rc-2026w49a" target="_blank">here</a>
+        * Week 49a of the Haskell node release is available <a href="https://github.com/input-output-hk/ouroboros-leios/releases/tag/rc-2026w49a" target="_blank">here</a>
         * Amaru node is also running on Musashi
         * Discord channel: [musashi-testnet](https://discord.com/channels/826816523368005654/1517210858365911242)
       * SanchoNet
@@ -88,15 +95,26 @@
         * The necessary step is to have the 12.0 version of the node capable of surviving the hard fork event
         * First stepping stone towards the Dijkstra era will be the submission of the New Constitution and guardrails governance action today
     * Readiness and community engagement
-      *
+      * <a href="https://x.com/blockfrost_io/status/2127803580904313125?a=pXtgsT1Dl3F0ovqL9ME&amp;s=20" target="_blank">Blockfrost services shutting down</a> remains in the focus of the Hard Fork working group
+        * Preview closes December 15, 2026
+        * Preprod and IPFS closes December 30, 2026
+        * Mainnet closes January 31, 2027
+      * Robertino and Bosko will start delegating ownership of different ecosystem segments for the community outreach on readiness using existing readiness tracker and interactive dependency map as complementary items
     * Node diversity
       * [Block produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
         * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
+      * Amaru
+        * For the next 3 weeks the Amaru team will be hosting a permissionless discussion on various media about <a href="https://x.com/Amaru_Cardano/status/2130094040267862418" target="_blank">their 2027 proposal draft,</a> read through it and let them know what we should revise
+      * [Cardano Node Diversity by Pragma](https://musik-c.github.io/cardano-node-diversity/#get-started)
+      * Scala 3 Cardano node
+        * [Synced mainnet from genesis to tip: 26h 21m](https://x.com/scasplte2/status/2128247805861143009?s=19)
     * Euler Scoping Working Group
       * Next meeting is scheduled for **15th December**
       * **Time:** 5pm UTC
       * **Meeting link:** [Google meet](https://meet.google.com/fzz-dsnz-mdv)
       * **Luma calendar:** [https://luma.com/calendar/cal-TMjYNpSY4huYYif](https://luma.com/calendar/cal-TMjYNpSY4huYYif)
+  * Cardano Online Hackathon
+    * \~850 entries; [https://alwaystrue.io/hackathon](https://alwaystrue.io/hackathon)
   * Hard Fork Working Group will continue to meet once a week until the Dijkstra era hard fork work solidifies enough to mandate more alignments and sync
 
 #### **Reference links and engagement points**
@@ -116,10 +134,15 @@
 * [Dijkstra Risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?usp=sharing)
 * [Dijkstra era parameters in CAP](https://cap.intersectmbo.org/#/detail/12)
 * [Antithesis](https://cardanofoundation.org/blog/improving-cardano-antithesis)
-* Recording
-* Transcript
-* Chat
+* [Recording](https://drive.google.com/file/d/1pBhnVwPWQO3TMZwtjacJWq_RjJ8A1XNM/view?usp=drive_link)
+* [Transcript](https://docs.google.com/document/d/1dymgCx271iH4IOAyc0TWzy6mGIztUYP_pTcRHR3bJfk/edit?usp=drive_link)
+* [Chat](https://drive.google.com/file/d/1kfBonQEyOYq8XVdRITY7XTabg1XDi4A5/view?usp=sharing)
 
 #### **Action items and next steps**
 
-*
+* **Robertino:** Check impact of CIP-159 on dapps with zero withdrawal "trick"
+* **Robertino/Bosko:** Meet offline to discuss and delegate ownership of different ecosystem segments for the community outreach on readiness
+* **Kevin/TSC:** Provide baseline to the Leios team for the hardware requirements
+  * **Jeff/IO:** Provide hardware requirements
+* **Bosko:** Add Blockfrost shutting down services to Dijkstra risk log
+* **Bosko:** Adjust Dijkstra risk log for better visibility and risk management
