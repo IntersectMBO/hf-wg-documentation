@@ -44,15 +44,29 @@
   * **Dijkstra Era hard fork**
     * Releases
       * 11.2.4
-        *
+        * Expected to be tagged later today or tomorrow
+        * Will require new benchmarks
       * [11.3](https://github.com/orgs/input-output-hk/projects/167/views/15)
-        *
+        * Still some PRs remain to be reviewed and merged
+        * Development teams shared [interactive map](https://claude.ai/artifact/WmzAJVkQJPrWKWghu3p92W?sk=NfW6DQaEPrNNo8q2yFWZHg) that shows road to node version 12.0.0 and the remaining work (it also shows vast amount of work already completed with the right toggles turned on)
+        * RC 2026w49a available since few days ago and is the closest version so far to 11.3
+        * Earliest time when 11.3 becomes available is early next week
+          * Would likely stem directly from RC 2026w50 release
+        * The working target remains Preview forking to Dijkstra era before Christmas
+          * Kevin, TSC chair, expressed concern over potentially having 11.3 for the fork instead of 12.0
+        * There needs to be a clear set of criteria to promote 11.3 to 12.0 and endorse it by the Hard Fork Working Group for the use on Preview
+        * Andrzej Kopec from Midnight underlined the need for the respective DBSync version compatible with the latest nodes which he got confirmation for about being ready and developed in parallel with the node
+    * Scope
+      *
     * Constitutional amendments
-      *
-    * Linear Leios
-      *
-    * Plutus
-      *
+      * [Version 8](https://cap.intersectmbo.org/#/detail/12) of the new constitution and guardrails have become available earlier today in CAP portal
+        * [Version 9](https://cap.intersectmbo.org/#/detail/12) expected later today where the abstract and motivation updates will be moved to their own fields; no change to the constitutional text.
+      * There is an upcoming meeting which would help finalize reference scripts
+    * Plutus cost models
+      * Quick overview and analysis done by the parameter committee as shared by Kevin
+      * There are certain changes that increase costs which people need to be aware of
+      * Will be addressed further on the parameter committee meeting next week
+      * Based on the current timelines, it is expected to happen after the hard fork
     * Cardano Testnets
       * DijkstraNet
         * Currently running with the pre-released 11.2.x version of the node
@@ -79,7 +93,10 @@
       * [Block produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
         * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
     * Euler Scoping Working Group
-      *
+      * Next meeting is scheduled for **15th December**
+      * **Time:** 5pm UTC
+      * **Meeting link:** [Google meet](https://meet.google.com/fzz-dsnz-mdv)
+      * **Luma calendar:** [https://luma.com/calendar/cal-TMjYNpSY4huYYif](https://luma.com/calendar/cal-TMjYNpSY4huYYif)
   * Hard Fork Working Group will continue to meet once a week until the Dijkstra era hard fork work solidifies enough to mandate more alignments and sync
 
 #### **Reference links and engagement points**
