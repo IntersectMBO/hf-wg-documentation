@@ -39,7 +39,8 @@
    * **Luma calendar:** [https://luma.com/calendar/cal-TMjYNpSY4huYYif](https://luma.com/calendar/cal-TMjYNpSY4huYYif)
 4. Cardano Online Hackathon
    1. 800 entries; [https://alwaystrue.io/hackathon](https://alwaystrue.io/hackathon)
-5. AOB
+5. Meetings by the end of 2026
+6. AOB
 
 #### Key materials
 
