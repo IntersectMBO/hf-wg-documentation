@@ -7,7 +7,8 @@
    1. Releases
       1. 11.2.4 - Jeff, Amani, Sam
       2. 11.3 - Sebastian
-   2. Constitutional amendments - [Dijkstra era parameters in CAP - v7](https://cap.intersectmbo.org/#/detail/12)
+   2. Constitutional amendments - [Dijkstra era parameters in CAP - v9](https://cap.intersectmbo.org/#/detail/12)
+      1. Go/no-go discussion/decision on mainnet submission
    3. Plutus V4 (Parameter Update)
       1. Parameter Committee got the cost model parameters from the Plutus team, which are to be used for V1-V4
       2. Review needed before preparing the governance action
