@@ -7,6 +7,7 @@
    1. Releases
       1. [11.2.4](https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4) is pre-released
       2. 11.3 - Sebastian
+         * [Direct deposits break v1-v3 withdraw-zero](https://github.com/IntersectMBO/cardano-ledger/issues/6329)
    2. Constitutional amendments - [Dijkstra era parameters in CAP - v10](https://cap.intersectmbo.org/#/detail/12)
       1. Go/no-go discussion/decision on mainnet submission
    3. Plutus V4 (Parameter Update)
