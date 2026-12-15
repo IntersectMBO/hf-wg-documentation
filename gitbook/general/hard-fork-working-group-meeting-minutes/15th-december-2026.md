@@ -5,9 +5,9 @@
 1. [Action items from the last call](https://cardanoupgrades.docs.intersectmbo.org/general/hard-fork-working-group-meeting-minutes/8th-december-2026#action-items-and-next-steps) - Bosko
 2. [Dijkstra era hard fork](https://cardanoupgrades.docs.intersectmbo.org/dijkstra-era/dijkstra-overview) - Bosko, all
    1. Releases
-      1. 11.2.4 - Jeff, Amani, Sam
+      1. [11.2.4](https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4) is pre-released
       2. 11.3 - Sebastian
-   2. Constitutional amendments - [Dijkstra era parameters in CAP - v9](https://cap.intersectmbo.org/#/detail/12)
+   2. Constitutional amendments - [Dijkstra era parameters in CAP - v10](https://cap.intersectmbo.org/#/detail/12)
       1. Go/no-go discussion/decision on mainnet submission
    3. Plutus V4 (Parameter Update)
       1. Parameter Committee got the cost model parameters from the Plutus team, which are to be used for V1-V4
