@@ -24,7 +24,6 @@
       1. Critical path
       2. [Readiness DevX initiative by AlwaysTrue](https://input-output-hk.github.io/devx-updates/map/dijkstra/) (interactive diagram)
       3. [Dijkstra Community Readiness GitHub View by AlwaysTrue](https://github.com/orgs/alwaystrueio/projects/1/views/1) (critical path)
-      4. [Mesh 2.0 released](https://x.com/meshsdk/status/2128448857642062326)
    7. Node diversity
       1. [Cardano Node Diversity by Pragma](https://musik-c.github.io/cardano-node-diversity/#get-started)
       2. [Blocks produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
@@ -51,20 +50,30 @@
   * **Dijkstra Era hard fork**
     * Releases
       * 11.2.4
-        *
-      * [11.3](https://github.com/orgs/input-output-hk/projects/167/views/15)
-        *
-    * Scope
-      * **CIP-159 / withdraw-zero impact (Dijkstra)**
-        *
-        * **Refs:** <a href="https://github.com/IntersectMBO/cardano-ledger/issues/6329" target="_blank">cardano-ledger#6329</a>, <a href="https://github.com/cardano-foundation/cip113-programmable-tokens/issues/148" target="_blank">cip113-programmable-tokens#148</a>
+        * Pre-released on 14th December
+        * Expected to be marked as mainnet ready within the next 2 days
+      * 11.3
+        * Progressing well, with few remaining PRs that need to be resolved
+        * [Direct deposits break v1-v3 withdraw-zero](https://github.com/IntersectMBO/cardano-ledger/issues/6329)&#x20;
+          * Will be resolved in a way that a top-level transaction with plutus v1-v3 scripts may withdraw zero from an account whatever its balance. Withdrawing the full balance stays valid and any other amount stays invalid.&#x20;
+        * Respective [PR to CIP-0159](https://github.com/cardano-foundation/CIPs/pull/1367) has been reviewed and merged
+        * Pre-release is expected in the next few days
     * Constitutional amendments
-      *
+      * <a href="https://cap.intersectmbo.org/#/detail/12" target="_blank">Version 10</a> of the new constitution and guardrails have become available yesterday in CAP portal
+      * There was a poll with Yes/No/Abstain voting options on the readiness of CAP-12 v10 for submission as a governance action to PreProd and mainnet
+        * 22 people
+        * 18 votes
+        * 15 yes votes
+        * 0 no votes
+        * 3 abstain votes
+        * 4 people dodnt vote
+      * Based on the above, Hard Fork working group endorses submission of the New constitution and guardrails script governance action on PreProd and mainnet before Christmas
+      * Security Council feedback will be taken into consideration
     * Plutus cost models
-      *
+      * Will be discussed async or in the next sessions
     * Cardano Testnets
       * DijkstraNet
-        * Currently running with the pre-released 11.2.x version of the node
+        * Expected to run soon with the 11.2.4 pre-release
           * It includes all of the Dijkstra scope but Linear Leios (CIP-164) and Fair Min Fees (CIP-23)
           * It also allows registration of BLS keys
         * Downstream tooling teams are encouraged to start the integration against the available Dijkstra era feature set
@@ -72,7 +81,7 @@
         * Discord channel: [dijkstra-net](https://discord.com/channels/826816523368005654/1565517149047361586)
       * Musashi Testnet
         * Downstream tooling teams are encouraged to do the early integration against 11.3 prototype on Musashi Testnet
-        * Week 49a of the Haskell node release is available <a href="https://github.com/input-output-hk/ouroboros-leios/releases/tag/rc-2026w49a" target="_blank">here</a>
+        * Week 50 of the Haskell node release is available <a href="https://github.com/input-output-hk/ouroboros-leios/releases/tag/rc-2026w50" target="_blank">here</a>
         * Amaru node is also running on Musashi
         * Discord channel: [musashi-testnet](https://discord.com/channels/826816523368005654/1517210858365911242)
       * SanchoNet
@@ -81,21 +90,18 @@
       * Preview
         * The target is to fork the Preview testnet in December with the right node version
         * The necessary step is to have the 12.0 version of the node capable of surviving the hard fork event
-        * First stepping stone towards the Dijkstra era will be the submission of the New Constitution and guardrails governance action today
     * Readiness and community engagement
       * <a href="https://x.com/blockfrost_io/status/2127803580904313125?a=pXtgsT1Dl3F0ovqL9ME&amp;s=20" target="_blank">Blockfrost services shutting down</a> remains in the focus of the Hard Fork working group
-        * Preview closes December 15, 2026
+        * Preview is now closed - [X announcement](https://x.com/blockfrost_io/status/2132828754124918974?a=gjhwNb_OEgULHbYCYQE\&s=20)
         * Preprod and IPFS closes December 30, 2026
         * Mainnet closes January 31, 2027
-      *
+        * Iagon Insights, Nexus by GeroWallet, and Demeter.Run all have compatible Blockfrost replacements available
     * Node diversity
       * [Block produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
         * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
       * Amaru
         * For the next 2 weeks the Amaru team will be hosting a permissionless discussion on various media about <a href="https://x.com/Amaru_Cardano/status/2130094040267862418" target="_blank">their 2027 proposal draft,</a> read through it and let them know what we should revise
       * [Cardano Node Diversity by Pragma](https://musik-c.github.io/cardano-node-diversity/#get-started)
-      * Scala 3 Cardano node
-        * [Synced mainnet from genesis to tip: 26h 21m](https://x.com/scasplte2/status/2128247805861143009?s=19)
     * Euler Scoping Working Group
       * Next meeting today
       * **Time:** 5pm UTC
@@ -120,10 +126,13 @@
 * [Dijkstra Risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?usp=sharing)
 * [Dijkstra era parameters in CAP](https://cap.intersectmbo.org/#/detail/12)
 * [Antithesis](https://cardanofoundation.org/blog/improving-cardano-antithesis)
-* Recording
-* Transcript
-* Chat
+* [Recording](https://drive.google.com/file/d/1gUo48wsvqXXcTuvjUnbdgpjV4qsKVVKO/view?usp=drive_link)
+* [Transcript](https://docs.google.com/document/d/1NieJtuDyYXwv5c2itVPrE79onO2J_2THC7BFcmpPHJ8/edit?usp=drive_link)
+* [Chat](https://drive.google.com/file/d/1gTMu0HpvhejScYAxAfI1mRslMLqhQSoi/view?usp=drive_link)
 
 #### **Action items and next steps**
 
-*
+* **Robertino/Bosko:** Meet offline to discuss and delegate ownership of different ecosystem segments for the community outreach on readiness
+* **Kevin/TSC:** Provide baseline to the Leios team for the hardware requirements
+  * **Jeff/IO:** Provide hardware requirements
+* **Bosko:** Adjust Dijkstra risk log for better visibility and risk management
