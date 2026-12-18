@@ -67,7 +67,7 @@
         * 0 no votes
         * 3 abstain votes
         * 4 people dodnt vote
-      * Based on the above, Hard Fork working group endorses submission of the New constitution and guardrails script governance action on PreProd and mainnet before Christmas
+      * Based on the above, Hard Fork working group recommends submission of the New constitution and guardrails script governance action on PreProd and mainnet before Christmas, subject to ratification by the Technical Steering Committee
       * Security Council feedback will be taken into consideration
     * Plutus cost models
       * Will be discussed async or in the next sessions
