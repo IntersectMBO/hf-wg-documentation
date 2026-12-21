@@ -5,6 +5,7 @@
 * [Introduction to hard forks](README.md)
 * [Hard Fork Initiation Submission Policy](general/hardfork-initation-submission-policy.md)
 * [Hard fork working group meeting minutes](general/hard-fork-working-group-meeting-minutes/README.md)
+  * [22nd December 2026](general/hard-fork-working-group-meeting-minutes/22nd-december-2026.md)
   * [15th December 2026](general/hard-fork-working-group-meeting-minutes/15th-december-2026.md)
   * [8th December 2026](general/hard-fork-working-group-meeting-minutes/8th-december-2026.md)
   * [3rd December 2026](general/hard-fork-working-group-meeting-minutes/3rd-december-2026.md)
