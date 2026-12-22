@@ -6,7 +6,7 @@
 2. [Dijkstra era hard fork](https://cardanoupgrades.docs.intersectmbo.org/dijkstra-era/dijkstra-overview) - Bosko, all
    1. Releases
       1. [11.2.4](https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4) is released and mainnet ready ✅
-      2. 11.3.0 is pre-released - Sebastian ✅
+      2. [11.3.0](https://github.com/IntersectMBO/cardano-node/releases/tag/11.3.0) is pre-released - Sebastian ✅
          * [Direct deposits break v1-v3 withdraw-zero](https://github.com/IntersectMBO/cardano-ledger/issues/6329)
       3. 12.0 - Sam, Sebastian
    2. New constitution and guardrails governance action on mainnet ✅
