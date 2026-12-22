@@ -5,17 +5,19 @@
 1. [Action items from the last call](https://cardanoupgrades.docs.intersectmbo.org/general/hard-fork-working-group-meeting-minutes/15th-december-2026#action-items-and-next-steps) - Bosko
 2. [Dijkstra era hard fork](https://cardanoupgrades.docs.intersectmbo.org/dijkstra-era/dijkstra-overview) - Bosko, all
    1. Releases
-      1. [11.2.4](https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4) is released and mainnet ready
-      2. 11.3.0 is pre-released - Sebastian
+      1. [11.2.4](https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4) is released and mainnet ready ✅
+      2. 11.3.0 is pre-released - Sebastian ✅
          * [Direct deposits break v1-v3 withdraw-zero](https://github.com/IntersectMBO/cardano-ledger/issues/6329)
       3. 12.0 - Sam, Sebastian
-   2. Constitutional amendments - [Dijkstra era parameters in CAP - v11](https://cap.intersectmbo.org/#/detail/12)
-      1.
+   2. New constitution and guardrails governance action on mainnet ✅
+      * via <a href="https://cardanoscan.io/govAction/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv" target="_blank">Cardanoscan</a>
+      * via <a href="https://adastat.net/governances/e203be1fda7a2fa1899c43535b5b5dcc6a4fa168cd73019bb82f5e319ae9165500" target="_blank">AdaStat</a>
+      * via <a href="https://gov.tools/actions/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv" target="_blank">GovTools</a>
    3. Plutus V4 (Parameter Update)
-      1.
    4. Forking
       1. Testnets
          * Hard fork release candidate (11.3), later promoted to 12.0, required for Preview and Preprod hard forks.
+         * Is the hard fork initiation governance action ready to be submitted to Preview?
       2. Mainnet
          * Linear Leios activation (Parameter Update) Once on Protocol Version 12, SPOs will need to register BLS keys and reach a stake threshold for the activation of the Linear Leios protocol. Parameters will then be fine tuned over a series of Parameter Update actions.
       3. Cardano’s contributors - In Memoriam in the Hard Fork metadata
