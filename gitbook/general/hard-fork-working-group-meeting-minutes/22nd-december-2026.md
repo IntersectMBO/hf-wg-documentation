@@ -46,43 +46,70 @@
 * Summary
   * **Dijkstra Era hard fork**
     * Releases
-      * 11.2.4
-        *
-      * 11.3.0
-        *
+      * [11.2.4](https://github.com/IntersectMBO/cardano-node/releases/tag/11.2.4)
+        * Its released as mainnet ready on 16th December
+        * Lays much of the groundwork for the Dijkstra era, Linear Leios, and Peras
+        * Includes fixes for memory regression observed in the 11.1.x family of releases
+      * [11.3.0](https://github.com/IntersectMBO/cardano-node/releases/tag/11.3.0)
+        * Pre-released on 21st December
+        * Pre-release version of `cardano-node` that is not intended to be run on mainnet
+        * The headline change is a **feature-complete Dijkstra era and protocol version 12** for use on upgraded testnets, including nested transactions and Leios: blocks announce endorser blocks, a committee of stake pools votes on them with BLS keys, and later blocks certify them
+        * Both Dijkstra and Leios stay behind experimental flags.
+        * Changes the ledger snapshot format
+        * Moves the configuration to `cardano-config` format 4
+        * Makes tx-submission V2 configurable
+        * Prepares blocks one slot ahead
+        * Updates the networking stack to `ouroboros-network` 3.0 and consensus to `ouroboros-consensus` 6.0.
       * 12.0
-        *
-    * Constitutional amendments
-      *
+        * Few more fixes remain to be added
+        * Earliest possible chance for a tagged version is 23rd December
+        * Tag forged block headers with the node version as of CIP-0203 on [GitHub](https://github.com/IntersectMBO/cardano-node/pull/6817)
+        * [Road to Node 12.0.0](https://claude.ai/artifact/WmzAJVkQJPrWKWghu3p92W?sk=NfW6DQaEPrNNo8q2yFWZHg)
+    * New constitution and guardrails governance action on mainnet&#x20;
+      * via <a href="https://cardanoscan.io/govAction/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv" target="_blank">Cardanoscan</a>
+      * via <a href="https://adastat.net/governances/e203be1fda7a2fa1899c43535b5b5dcc6a4fa168cd73019bb82f5e319ae9165500" target="_blank">AdaStat</a>
+      * via <a href="https://gov.tools/actions/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv" target="_blank">GovTools</a>
     * Plutus cost models
-      *
+      * Will be discussed async or in the next sessions
     * Cardano Testnets
-      * DijkstraNet
-        *
-      * Musashi Testnet
-        *
-      * SanchoNet
-        *
       * Preview
-        *
-      * PreProd
-        *
+        * The target is to fork the Preview testnet in December with the right node version
+        * If 12.0 version becomes available before Christmas on 25th December, preview fork is possible in the week of 28th December
+          * There were no concerns raised with the idea of forking preview in the week of 28th December if 12.0 version becomes available in the week of 21st December
+          * TSC representative Ryan Wiley (Cerkoryn) didnt raise the objection
+        * The necessary step is to have the 12.0 version of the node capable of surviving the hard fork event
+      * Musashi Testnet
+        * Downstream tooling teams are encouraged to do the integration against 11.3.0 pre-release on Musashi Testnet
+        * Week 51a of the Haskell node release (recommended for the use on Musashi) is available <a href="https://github.com/input-output-hk/ouroboros-leios/releases/tag/rc-2026w51a" target="_blank">here</a>
+        * Discord channel: <a href="https://discord.com/channels/826816523368005654/1517210858365911242" target="_blank">musashi-testnet</a>
+      * DijkstraNet
+        * Currently running with the 11.2.4 full release
+          * It includes all of the Dijkstra scope but Linear Leios (CIP-164) and Fair Min Fees (CIP-23)
+          * It also allows registration of BLS keys
+        * Expected to be soon fully superseded with Musashi and Preview testnets
+          * Will happen as soon as the hard fork governance action is submitted on Preview
+        * Advanced configuration of DijkstraNet Testnet available <a href="https://book.play.dev.cardano.org/adv-dijkstra.html" target="_blank">here</a>
+        * Discord channel: <a href="https://discord.com/channels/826816523368005654/1565517149047361586" target="_blank">dijkstra-net</a>
+      * SanchoNet
+        * [Infrastructure Shutdown Announcement](https://discord.com/channels/826816523368005654/1141734250438197370/1585047901024030882)
+        * Discord channel: <a href="https://discord.com/channels/826816523368005654/1141734250438197370" target="_blank">sanchonet</a>
     * Readiness and community engagement
-      * <a href="https://x.com/blockfrost_io/status/2127803580904313125?a=pXtgsT1Dl3F0ovqL9ME&amp;s=20" target="_blank">Blockfrost services shutting down</a> remains in the focus of the Hard Fork working group
+      * [Daedalus Dojo 12.2.0 available](https://dojo.daedaluswallet.io/download/)
+        * Daedalus Dojo is the Daedalus full-node wallet for Cardano's experimental test networks. Like Daedalus, it runs a Cardano node on your computer and keeps a full copy of the network's chain
+      * <a href="https://x.com/blockfrost_io/status/2127803580904313125?a=pXtgsT1Dl3F0ovqL9ME&amp;s=20" target="_blank">Blockfrost services shutting down</a>&#x20;
         * Preview is now closed - [X announcement](https://x.com/blockfrost_io/status/2132828754124918974?a=gjhwNb_OEgULHbYCYQE\&s=20)
-        * Preprod and IPFS closes in 8 days December 30, 2026
+        * Preprod and IPFS closes in 8 days, on December 30, 2026
         * Mainnet closes January 31, 2027
         * Iagon Insights, Nexus by GeroWallet, and Demeter.Run all have compatible Blockfrost replacements available
     * Node diversity
       * [Block produced on mainnet](https://kleioscan.com/#/mainnet/nodes)
         * cardano-node, Amaru, Dingo, cardano-bean, tsunagi
-      * Amaru
-        *
+      * Amaru team expects to cover [Dijkstra scope by 25th March](https://github.com/pragma-org/amaru/milestone/28)
       * [Cardano Node Diversity by Pragma](https://musik-c.github.io/cardano-node-diversity/#get-started)
     * Euler Scoping Working Group
-      * Next meeting ?
+      * **Next meeting:** 12th January
       * **Time:** 5pm UTC
-      * **Meeting link:**&#x20;
+      * **Meeting link:** [Google meet](https://meet.google.com/hev-ifep-bfk)
       * **Luma calendar:** [https://luma.com/calendar/cal-TMjYNpSY4huYYif](https://luma.com/calendar/cal-TMjYNpSY4huYYif)
   * Hard Fork Working Group will continue to meet once a week until the Dijkstra era hard fork work solidifies enough to mandate more alignments and sync
 
@@ -103,10 +130,12 @@
 * [Dijkstra Risk log](https://docs.google.com/spreadsheets/d/1NXMFkCpqNlq8SPSgzPNi_ZYLUg25tVWU-i4yz7fQhcI/edit?usp=sharing)
 * [Dijkstra era parameters in CAP](https://cap.intersectmbo.org/#/detail/12)
 * [Antithesis](https://cardanofoundation.org/blog/improving-cardano-antithesis)
-* Recording
-* Transcript
-* Chat
+* [Recording](https://drive.google.com/file/d/1suCPyjjPZyrC-9xIgBVHNgUUM9alD0kK/view?usp=drive_link)
+* [Transcript](https://docs.google.com/document/d/1_j_hZk3rJBW-u6AOvI4tlrjxaYLuvU1_bNf89tikedI/edit?usp=drive_link)
+* [Chat](https://drive.google.com/file/d/1Vfe0_kGvGMLF-je_d1Ji14YmwiQ3Q8dz/view?usp=drive_link)
 
 #### **Action items and next steps**
 
-*
+* **Kevin/TSC:** Provide baseline to the Leios team for the hardware requirements
+  * **Jeff/IO:** Provide hardware requirements
+* **Bosko:** Adjust Dijkstra risk log for better visibility and risk management
