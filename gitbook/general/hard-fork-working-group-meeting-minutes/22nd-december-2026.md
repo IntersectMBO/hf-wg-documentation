@@ -9,6 +9,7 @@
       2. [11.3.0](https://github.com/IntersectMBO/cardano-node/releases/tag/11.3.0) is pre-released - Sebastian ✅
          * [Direct deposits break v1-v3 withdraw-zero](https://github.com/IntersectMBO/cardano-ledger/issues/6329)
       3. 12.0 - Sam, Sebastian
+         * [Road to Node 12.0.0](https://claude.ai/artifact/WmzAJVkQJPrWKWghu3p92W?sk=NfW6DQaEPrNNo8q2yFWZHg)
    2. New constitution and guardrails governance action on mainnet ✅
       * via <a href="https://cardanoscan.io/govAction/gov_action1ugpmu8760gh6rzvugdf4kk6ae34ylgtge4esrxac9a0rrxhfze2sq9a46cv" target="_blank">Cardanoscan</a>
       * via <a href="https://adastat.net/governances/e203be1fda7a2fa1899c43535b5b5dcc6a4fa168cd73019bb82f5e319ae9165500" target="_blank">AdaStat</a>
