@@ -26,9 +26,13 @@ Third, additional option, is to leave a comment in the respective tab of the [li
 
 Dijkstra era features monitor on [the kleioscan page](https://kleioscan.com/#/dijkstra/dijkstra)
 
-Impact assessments available [here](https://cardanoupgrades.docs.intersectmbo.org/dijkstra-era-upgrade/dijkstra-upgrade-overview) (as subpages).
+#### **Important Notes**
+
+* Impact assessments available [here](https://cardanoupgrades.docs.intersectmbo.org/dijkstra-era-upgrade/dijkstra-upgrade-overview) (as subpages).
 
 <div align="left"><figure><img src="../.gitbook/assets/Screenshot 2026-12-23 at 12.56.41.png" alt="" width="147"><figcaption></figcaption></figure></div>
+
+* withdraw-0 trick handling post Dijkstra ([#1](https://x.com/theroberm/status/2133934729690747318?s=20), [#2](https://x.com/cie1931xyz/status/2133951091746427272?a=jiA_8o65s1qY5DjWO-E\&s=20))
 
 #### **Overall readiness status** 🔴
 
